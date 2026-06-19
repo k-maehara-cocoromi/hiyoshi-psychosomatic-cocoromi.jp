@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>こころみクリニック日吉駅前院｜心療内科・精神科</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #2A5F96;
+  --blue: #4A90CC;
+  --sky: #72BEE8;
+  --pale: #F0F8FF;
+  --white: #FFFFFF;
+  --text: #2A4060;
+  --muted: #6A96BB;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── HEADER ── */
+header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(42,95,150,0.96);
+  backdrop-filter: blur(8px);
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 60px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+}
+.logo {
+  color: var(--white);
+  font-family: 'Noto Serif JP', serif;
+  font-size: 13px; font-weight: 700; line-height: 1.35; letter-spacing: 0.03em;
+}
+.header-cta {
+  background: var(--sky); color: var(--white);
+  border: none; border-radius: 6px;
+  padding: 8px 16px; font-size: 12px; font-weight: 700;
+  cursor: pointer; text-decoration: none; letter-spacing: 0.05em;
+  transition: background 0.2s, transform 0.15s; white-space: nowrap;
+}
+.header-cta:hover { background: #4CA0D6; transform: scale(1.04); }
+
+/* ── GNAV ── */
+.gnav {
+  background: var(--white);
+  border-bottom: 1px solid #dce8f5;
+  overflow-x: auto; white-space: nowrap;
+  scrollbar-width: none;
+}
+.gnav::-webkit-scrollbar { display: none; }
+.gnav-inner {
+  display: inline-flex; gap: 0;
+  padding: 0 16px;
+}
+.gnav a {
+  display: inline-block;
+  padding: 13px 16px;
+  font-size: 12px; font-weight: 500; color: var(--navy);
+  text-decoration: none; letter-spacing: 0.04em;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+.gnav a:hover { color: var(--blue); border-bottom-color: var(--sky); }
+
+/* ── HERO ── */
+.hero {
+  position: relative; min-height: 520px;
+  background:
+    linear-gradient(135deg, rgba(30,78,130,0.70) 0%, rgba(20,55,100,0.62) 40%, rgba(42,95,150,0.55) 100%),
+    url('https://lh7-rt.googleusercontent.com/sitesz/AClOY7oWwy_tcvsROpkqvq38FE_HK24Pv3qyqLF2m3C_k9EXrCAOvJ8nOsCSjp4uo34ryHaW2OBkxxM86v3z8CTOXKf_bHKBd72zRSrIsyFznUY1leuvQX0jtyFIzPYGdDE779CBtbHwEC-4v91_qwUJQCWV9DPEwsDdVIwNz7EUWhK2IZ3asKGFBfdKDq4jhRm99dRt=s2048?key=GDZlO6BWUEtKFID5exFyNw') center/cover no-repeat;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; padding: 72px 20px 110px;
+}
+.hero-inner { position: relative; text-align: center; max-width: 720px; }
+.hero-eyebrow {
+  color: var(--sky); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: 'Noto Serif JP', serif; color: var(--white);
+  font-size: clamp(22px, 4.5vw, 38px); font-weight: 700;
+  line-height: 1.5; margin-bottom: 16px; letter-spacing: 0.04em;
+}
+.hero-main-copy {
+  color: var(--sky); font-size: clamp(13px, 2.5vw, 17px);
+  font-weight: 700; margin-bottom: 14px; line-height: 1.7; letter-spacing: 0.04em;
+}
+.hero-sub {
+  color: rgba(255,255,255,0.82); font-size: clamp(12px, 1.8vw, 14px);
+  line-height: 1.9; margin-bottom: 36px; font-weight: 300;
+}
+.cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--sky); color: var(--white);
+  padding: 14px 28px; border-radius: 8px;
+  font-size: 14px; font-weight: 700; text-decoration: none;
+  letter-spacing: 0.06em;
+  box-shadow: 0 4px 20px rgba(91,175,224,0.4);
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-primary:hover { background: #4CA0D6; transform: translateY(-2px); }
+.btn-line {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #06C755; color: var(--white);
+  padding: 14px 28px; border-radius: 8px;
+  font-size: 14px; font-weight: 700; text-decoration: none;
+  letter-spacing: 0.06em; transition: background 0.2s, transform 0.15s;
+}
+.btn-line:hover { background: #05B04C; transform: translateY(-2px); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: transparent; color: rgba(255,255,255,0.88);
+  padding: 14px 24px; border-radius: 8px;
+  font-size: 13px; font-weight: 500; text-decoration: none;
+  border: 1.5px solid rgba(255,255,255,0.35);
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-outline:hover { border-color: rgba(255,255,255,0.75); color: var(--white); }
+.wave-divider { position: absolute; bottom: -2px; left: 0; right: 0; line-height: 0; }
+.wave-divider svg { display: block; width: 100%; }
+
+/* ── SECTION COMMONS ── */
+section { padding: 56px 0; }
+.section-inner { padding: 0 20px; max-width: 900px; margin: 0 auto; }
+.section-header { margin-bottom: 32px; }
+.section-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(18px, 3.5vw, 26px); font-weight: 700;
+  color: var(--navy); letter-spacing: 0.04em; line-height: 1.4;
+}
+.section-sub {
+  font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.7;
+}
+.section-pale { background: var(--pale); }
+.section-dark { background: linear-gradient(180deg, #2A5F96 0%, #1E4E82 100%); }
+.section-dark .section-title { color: var(--white); }
+
+/* ── CAROUSEL ── */
+.carousel-section { padding: 56px 0; }
+.carousel-header {
+  padding: 0 20px; margin-bottom: 24px;
+  display: flex; align-items: baseline; gap: 14px;
+}
+.carousel-wrap { position: relative; }
+.carousel {
+  display: flex; gap: 14px; overflow-x: auto;
+  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  padding: 6px 20px 20px; scrollbar-width: none;
+}
+.carousel::-webkit-scrollbar { display: none; }
+.carousel-btn {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 38px; height: 38px; background: #3A73AE; color: var(--white);
+  border: none; border-radius: 50%; font-size: 16px; cursor: pointer;
+  z-index: 10; box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s, transform 0.15s;
+}
+.carousel-btn:hover { background: var(--blue); transform: translateY(-50%) scale(1.08); }
+.carousel-btn.prev { left: 2px; }
+.carousel-btn.next { right: 2px; }
+
+/* ── CARD ── */
+.card {
+  scroll-snap-align: start; flex: 0 0 260px;
+  background: var(--white); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 2px 12px rgba(26,58,92,0.09);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(26,58,92,0.16); }
+.card-img {
+  height: 150px; display: flex; align-items: center; justify-content: center;
+  font-size: 44px; position: relative; cursor: pointer; overflow: hidden;
+}
+.card-img img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.card-img .edit-overlay {
+  position: absolute; inset: 0; background: rgba(42,95,150,0.55);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.2s; color: #fff;
+  font-size: 12px; font-family: 'Noto Sans JP', sans-serif; gap: 5px; pointer-events: none;
+}
+.card-img .edit-overlay span { font-size: 20px; }
+.card-img:hover .edit-overlay { opacity: 1; }
+.card-body { padding: 16px; }
+.card-tag {
+  display: inline-block; background: var(--pale); color: var(--blue);
+  font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+  padding: 3px 8px; border-radius: 4px; margin-bottom: 8px;
+}
+.card h3 {
+  font-family: 'Noto Serif JP', serif; font-size: 14px; font-weight: 700;
+  color: var(--navy); margin-bottom: 6px; line-height: 1.5;
+}
+.card p { font-size: 12px; color: var(--muted); line-height: 1.65; }
+
+/* dark section cards */
+.section-dark .card {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+}
+.section-dark .card h3 { color: var(--white); }
+.section-dark .card p { color: rgba(255,255,255,0.65); }
+.section-dark .card-tag { background: rgba(91,175,224,0.2); color: var(--sky); }
+
+/* ── REASON CARDS (wide) ── */
+.reason-grid {
+  display: grid; grid-template-columns: 1fr; gap: 20px;
+}
+.reason-card {
+  background: var(--white); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 2px 12px rgba(26,58,92,0.09);
+  display: flex; flex-direction: column;
+}
+.reason-card-img {
+  height: 160px; background: linear-gradient(135deg,#EEF5FB,#D4E8F7);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 48px; position: relative; cursor: pointer; overflow: hidden;
+}
+.reason-card-img img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.reason-card-img .edit-overlay {
+  position: absolute; inset: 0; background: rgba(42,95,150,0.55);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.2s; color: #fff;
+  font-size: 12px; font-family: 'Noto Sans JP', sans-serif; gap: 5px; pointer-events: none;
+}
+.reason-card-img .edit-overlay span { font-size: 20px; }
+.reason-card-img:hover .edit-overlay { opacity: 1; }
+.reason-card-body { padding: 20px 22px 22px; }
+.reason-num {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.15em;
+  color: var(--sky); margin-bottom: 6px;
+}
+.reason-card h3 {
+  font-family: 'Noto Serif JP', serif; font-size: 16px; font-weight: 700;
+  color: var(--navy); margin-bottom: 10px; line-height: 1.5;
+}
+.reason-card p { font-size: 13px; color: var(--text); line-height: 1.8; }
+
+/* ── FLOW ── */
+.flow-list { list-style: none; counter-reset: flow; }
+.flow-item {
+  counter-increment: flow;
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 18px 0; border-bottom: 1px solid #dce8f5;
+}
+.flow-item:last-child { border-bottom: none; }
+.flow-num {
+  flex: 0 0 40px; height: 40px;
+  background: var(--navy); color: var(--white);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif JP', serif; font-size: 16px; font-weight: 700;
+}
+.flow-content h4 {
+  font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 4px;
+}
+.flow-content p { font-size: 13px; color: var(--muted); line-height: 1.7; }
+
+/* ── FAQ ── */
+.faq-list { list-style: none; }
+.faq-item { border-bottom: 1px solid #dce8f5; }
+.faq-q {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; gap: 12px;
+  padding: 18px 4px; text-align: left;
+  font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700;
+  color: var(--navy); transition: color 0.2s;
+}
+.faq-q:hover { color: var(--blue); }
+.faq-icon {
+  flex: 0 0 24px; height: 24px; border-radius: 50%;
+  background: var(--pale); color: var(--blue);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; transition: background 0.2s, transform 0.3s;
+}
+.faq-item.open .faq-icon { background: var(--navy); color: var(--white); transform: rotate(45deg); }
+.faq-a {
+  display: none; padding: 0 4px 18px 36px;
+  font-size: 13px; color: var(--text); line-height: 1.85;
+}
+.faq-item.open .faq-a { display: block; }
+
+/* ── ACCESS ── */
+.access-grid {
+  display: grid; grid-template-columns: 1fr; gap: 24px;
+}
+.access-map iframe {
+  width: 100%; height: 240px; border: none; border-radius: 10px;
+  display: block;
+}
+.access-info h3 {
+  font-family: 'Noto Serif JP', serif; font-size: 16px; font-weight: 700;
+  color: var(--navy); margin-bottom: 12px;
+}
+.access-info address {
+  font-style: normal; font-size: 13px; color: var(--text); line-height: 1.9; margin-bottom: 16px;
+}
+.hours-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.hours-table th {
+  background: var(--navy); color: var(--white);
+  padding: 10px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-align: left;
+}
+.hours-table td { padding: 10px 12px; border-bottom: 1px solid #dce8f5; }
+.hours-table tr:last-child td { border-bottom: none; }
+.hours-table tr:nth-child(even) td { background: var(--pale); }
+
+/* ── INFO STRIP ── */
+.info-strip { background: #3A73AE; color: var(--white); padding: 40px 20px; }
+.info-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 24px; max-width: 860px; margin: 0 auto;
+}
+.info-item { text-align: center; }
+.info-item .label {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.15em;
+  color: var(--sky); text-transform: uppercase; margin-bottom: 6px;
+}
+.info-item .value {
+  font-family: 'Noto Serif JP', serif; font-size: 16px; font-weight: 700; line-height: 1.5;
+}
+.info-item .note { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 3px; }
+
+/* ── CTA BANNER ── */
+.cta-banner {
+  background: linear-gradient(135deg, var(--sky) 0%, var(--blue) 100%);
+  padding: 56px 20px; text-align: center;
+}
+.cta-banner h2 {
+  font-family: 'Noto Serif JP', serif; color: var(--white);
+  font-size: clamp(18px, 3.5vw, 26px); font-weight: 700;
+  margin-bottom: 10px; letter-spacing: 0.04em;
+}
+.cta-banner .strong-copy {
+  color: var(--white); font-size: 14px; font-weight: 700;
+  margin-bottom: 14px; line-height: 1.8;
+}
+.cta-banner p { color: rgba(255,255,255,0.85); font-size: 13px; margin-bottom: 28px; line-height: 1.85; }
+.cta-btn-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-white {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--white); color: var(--blue);
+  padding: 15px 32px; border-radius: 8px;
+  font-size: 15px; font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.14); transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.18); }
+.btn-white-line {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #06C755; color: var(--white);
+  padding: 15px 32px; border-radius: 8px;
+  font-size: 15px; font-weight: 700; text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-white-line:hover { background: #05B04C; transform: translateY(-2px); }
+.btn-sub {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: transparent; color: rgba(255,255,255,0.9);
+  padding: 15px 24px; border-radius: 8px;
+  font-size: 13px; font-weight: 500; text-decoration: none;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  transition: border-color 0.2s;
+}
+.btn-sub:hover { border-color: rgba(255,255,255,0.8); }
+
+/* ── SECTION CTA BTN ── */
+.section-cta { margin-top: 28px; text-align: center; }
+.btn-blue {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--navy); color: var(--white);
+  padding: 13px 30px; border-radius: 8px;
+  font-size: 14px; font-weight: 700; text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-blue:hover { background: var(--blue); transform: translateY(-2px); }
+
+/* ── DOCTOR ── */
+.doctor-card {
+  background: var(--white); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 2px 14px rgba(26,58,92,0.1);
+}
+.doctor-card-img {
+  height: 200px; background: linear-gradient(135deg,#2A5F96,#5BAFE0);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 64px; position: relative; cursor: pointer; overflow: hidden;
+}
+.doctor-card-img img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.doctor-card-img .edit-overlay {
+  position: absolute; inset: 0; background: rgba(42,95,150,0.55);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.2s; color: #fff;
+  font-size: 12px; font-family: 'Noto Sans JP', sans-serif; gap: 5px; pointer-events: none;
+}
+.doctor-card-img .edit-overlay span { font-size: 20px; }
+.doctor-card-img:hover .edit-overlay { opacity: 1; }
+.doctor-card-body { padding: 22px 24px; }
+.doctor-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.15em;
+  color: var(--sky); margin-bottom: 6px;
+}
+.doctor-name {
+  font-family: 'Noto Serif JP', serif; font-size: 20px; font-weight: 700;
+  color: var(--navy); margin-bottom: 12px;
+}
+.doctor-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.doctor-tag {
+  background: var(--pale); color: var(--blue);
+  font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;
+}
+.doctor-greeting { font-size: 13px; color: var(--text); line-height: 1.85; }
+
+/* ── TREATMENT ── */
+.treatment-body { font-size: 14px; color: var(--text); line-height: 1.9; margin-bottom: 24px; }
+.treatment-sub {
+  background: var(--pale); border-left: 3px solid var(--sky);
+  padding: 18px 20px; border-radius: 0 8px 8px 0; margin-bottom: 20px;
+}
+.treatment-sub h3 {
+  font-family: 'Noto Serif JP', serif; font-size: 15px; font-weight: 700;
+  color: var(--navy); margin-bottom: 8px;
+}
+.treatment-sub p { font-size: 13px; color: var(--text); line-height: 1.85; }
+
+/* ── IMAGE DIALOG ── */
+.img-dialog-backdrop {
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.45); z-index: 9000;
+  align-items: center; justify-content: center;
+}
+.img-dialog-backdrop.open { display: flex; }
+.img-dialog {
+  background: #fff; border-radius: 12px; padding: 24px;
+  width: min(400px, 90vw);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.22);
+  font-family: 'Noto Sans JP', sans-serif;
+}
+.img-dialog h4 { font-size: 14px; font-weight: 700; color: #2A5F96; margin-bottom: 12px; }
+.img-dialog input[type=text] {
+  width: 100%; border: 1.5px solid #b0ccee; border-radius: 6px;
+  padding: 9px 11px; font-size: 13px; color: #2A4060; outline: none; margin-bottom: 8px;
+}
+.img-dialog input[type=text]:focus { border-color: #4A90CC; }
+.img-dialog-preview {
+  width: 100%; height: 110px; border-radius: 6px; object-fit: cover;
+  display: none; margin-bottom: 8px; border: 1px solid #dde8f5;
+}
+.img-dialog-note { font-size: 11px; color: #6A96BB; line-height: 1.65; margin-bottom: 4px; }
+.img-dialog-btns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; }
+.img-dialog-btns button {
+  padding: 8px 20px; border-radius: 6px; font-size: 13px; font-weight: 700;
+  cursor: pointer; border: none;
+}
+.btn-apply { background: #4A90CC; color: #fff; }
+.btn-cancel { background: #eef2f7; color: #2A5F96; }
+
+/* ── FOOTER ── */
+footer { background: #1E4A78; color: rgba(255,255,255,0.7); }
+.footer-map { width: 100%; height: 240px; border: none; display: block; }
+.footer-body {
+  padding: 36px 20px 28px;
+  display: grid; grid-template-columns: 1fr; gap: 24px;
+  max-width: 900px; margin: 0 auto;
+}
+.footer-logo {
+  font-family: 'Noto Serif JP', serif; font-size: 15px; font-weight: 700;
+  color: var(--white); margin-bottom: 8px;
+}
+.footer-col h4 {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.15em;
+  color: var(--sky); text-transform: uppercase; margin-bottom: 10px;
+}
+.footer-col p, .footer-col address {
+  font-size: 12px; line-height: 1.9; font-style: normal; color: rgba(255,255,255,0.6);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  text-align: center; padding: 16px 20px;
+  font-size: 11px; color: rgba(255,255,255,0.3);
+}
+
+/* ── FADE IN ── */
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
+  .fade-in.visible { opacity: 1; transform: none; }
+}
+
+/* ── PC (769px+) ── */
+@media (min-width: 769px) {
+  header { padding: 0 48px; height: 66px; }
+  .logo { font-size: 15px; }
+  .header-cta { font-size: 14px; padding: 10px 24px; }
+  .gnav a { padding: 14px 20px; font-size: 13px; }
+  .gnav-inner { padding: 0 48px; }
+  .hero { min-height: 600px; padding: 100px 48px 130px; }
+  .hero h1 { font-size: 40px; }
+  .hero-main-copy { font-size: 18px; }
+  .hero-sub { font-size: 15px; }
+  .btn-primary, .btn-line { font-size: 16px; padding: 16px 36px; }
+  section { padding: 72px 0; }
+  .section-inner { padding: 0 48px; }
+  .carousel-header { padding: 0 48px; }
+  .carousel { padding: 6px 48px 24px; }
+  .card { flex: 0 0 300px; }
+  .card-img { height: 170px; }
+  .card h3 { font-size: 15px; }
+  .card p { font-size: 13px; }
+  .reason-grid { grid-template-columns: repeat(2, 1fr); }
+  .reason-card-img { height: 200px; }
+  .reason-card h3 { font-size: 17px; }
+  .reason-card p { font-size: 14px; }
+  .access-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .access-map iframe { height: 300px; }
+  .info-grid { grid-template-columns: repeat(4, 1fr); padding: 0 48px; }
+  .info-item .value { font-size: 18px; }
+  .cta-banner { padding: 72px 48px; }
+  .footer-body { padding: 48px 48px 36px; grid-template-columns: 1.5fr 1fr 1fr 1fr; }
+  .footer-map { height: 320px; }
+  .doctor-card { display: grid; grid-template-columns: 280px 1fr; }
+  .doctor-card-img { height: 100%; min-height: 220px; }
+  .doctor-name { font-size: 22px; }
+}
+
+/* ── TABLET (601-768px) ── */
+@media (min-width: 601px) and (max-width: 768px) {
+  .reason-grid { grid-template-columns: repeat(2, 1fr); }
+  .info-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-body { grid-template-columns: repeat(2, 1fr); }
+  .footer-map { height: 280px; }
+}
+
+/* ── MOBILE (600px-) ── */
+@media (max-width: 600px) {
+  header { padding: 0 14px; height: 54px; }
+  .logo { font-size: 12px; }
+  .header-cta { font-size: 11px; padding: 7px 12px; }
+  .hero { min-height: 460px; padding: 60px 16px 100px; }
+  .cta-group { flex-direction: column; align-items: center; }
+  .btn-primary, .btn-line, .btn-outline { width: 100%; justify-content: center; font-size: 14px; }
+  .carousel-btn { display: none; }
+  .card { flex: 0 0 calc(100vw - 52px); }
+  .cta-banner { padding: 48px 16px; }
+  .cta-btn-group { flex-direction: column; align-items: center; }
+  .btn-white, .btn-white-line, .btn-sub { width: 100%; justify-content: center; }
+  .section-inner { padding: 0 16px; }
+  .carousel-header { padding: 0 16px; }
+  .carousel { padding: 6px 16px 20px; }
+  .hours-table th:last-child, .hours-table td:last-child { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">こころみクリニック<br>日吉駅前院</div>
+  <a href="#reserve" class="header-cta">初診WEB予約</a>
+</header>
+
+<!-- GNAV -->
+<nav class="gnav">
+  <div class="gnav-inner">
+    <a href="#symptoms">症状から探す</a>
+    <a href="#reasons">選ばれる理由</a>
+    <a href="#treatment-content">診療内容</a>
+    <a href="#treatment">治療方針</a>
+    <a href="#doctor">医師紹介</a>
+    <a href="#flow">初診の流れ</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</nav>
+
+<!-- 1. HERO -->
+<section class="hero" style="padding-bottom:120px;">
+  <div class="hero-inner fade-in">
+    <p class="hero-eyebrow">心療内科・精神科 ／ 日吉駅前院</p>
+    <h1>日吉で、こころも、からだも、<br>まとめて相談できる<br>心療内科・精神科</h1>
+    <p class="hero-main-copy">日吉駅直結 × 平日夜21時 × 土日祝も。<br>こころも、からだも、まとめて相談。</p>
+    <p class="hero-sub">
+      眠れない、気分が落ちる、朝起きられない、動悸がする。<br>
+      そんな不調は、こころだけでなく、からだの状態が関係することもあります。<br>
+      心療内科・精神科として、必要に応じて内科とも連携しながら、<br>心身両面から診療します。
+    </p>
+    <div class="cta-group">
+      <a href="#reserve" class="btn-primary">初診WEB予約</a>
+      <a href="#reserve" class="btn-line">LINEで予約する</a>
+      <a href="#access" class="btn-outline">アクセスを見る</a>
+    </div>
+  </div>
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+</section>
+
+<!-- 2. 症状訴求 -->
+<section id="symptoms">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">こんな症状・お悩みはありませんか</h2>
+    </div>
+  </div>
+  <div class="carousel-wrap">
+    <button class="carousel-btn prev" onclick="scrollCarousel(this,-1)">‹</button>
+    <div class="carousel">
+      <div class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#EEF5FB,#D4E8F7);" data-img-id="img-s1" onclick="openImgDialog(this)"><img src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/06/forvisitor-psychosomatic-medicine.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"><div class="edit-overlay"><span>🖼</span>画像を変更</div></div>
+        <div class="card-body">
+          <span class="card-tag">睡眠</span>
+          <h3>眠れない・朝起きられない</h3>
+          <p>寝つきが悪い、途中で目が覚める、朝なかなか起きられない。慢性的な睡眠の悩みはこころのサインかもしれません。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#EEF5FB,#D4E8F7);" data-img-id="img-s2" onclick="openImgDialog(this)">😔<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">気分</span>
+          <h3>気分の落ち込み・やる気が出ない</h3>
+          <p>何をしても楽しくない、やる気が出ない、理由もなく涙が出る。うつの症状は本人も気づきにくいものです。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#EEF5FB,#D4E8F7);" data-img-id="img-s3" onclick="openImgDialog(this)">😰<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">不安・緊張</span>
+          <h3>不安が強い・人前で緊張する</h3>
+          <p>漠然とした不安が消えない、人前での緊張が強い、パニックのような症状がある。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#EEF5FB,#D4E8F7);" data-img-id="img-s4" onclick="openImgDialog(this)">💓<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">身体症状</span>
+          <h3>動悸・息苦しさ・喉のつかえ感</h3>
+          <p>心臓や呼吸の異常を感じる、喉に何か詰まった感じがする。こころの不調が身体症状として現れることがあります。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#EEF5FB,#D4E8F7);" data-img-id="img-s5" onclick="openImgDialog(this)">🤕<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">原因不明の不調</span>
+          <h3>頭痛・腹痛など原因のはっきりしない不調</h3>
+          <p>検査では異常がないと言われても続く痛みや不快感。ストレスや心理的な要因が関係していることもあります。</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-btn next" onclick="scrollCarousel(this,1)">›</button>
+  </div>
+</section>
+
+<!-- 3. 選ばれる理由 -->
+<section id="reasons" class="section-pale">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">こころみクリニック日吉駅前院が<br>選ばれる４つの理由</h2>
+    </div>
+    <div class="reason-grid">
+      <div class="reason-card fade-in">
+        <div class="reason-card-img" data-img-id="img-r1" onclick="openImgDialog(this)">🏥<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="reason-card-body">
+          <p class="reason-num">REASON 01</p>
+          <h3>人目が気になりにくい、3階・奥の落ち着いた環境</h3>
+          <p>心療内科・精神科は、人目が気になって受診をためらう方も多い診療科です。当院では、人通りの多い場所ではなく、3階の奥まった落ち着いた診療エリアでご案内し、初めての方でも比較的受診しやすい環境づくりを大切にしています。</p>
+        </div>
+      </div>
+      <div class="reason-card fade-in">
+        <div class="reason-card-img" data-img-id="img-r2" onclick="openImgDialog(this)">🩺<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="reason-card-body">
+          <p class="reason-num">REASON 02</p>
+          <h3>こころも、からだも、まとめて相談できる</h3>
+          <p>動悸、息苦しさ、頭痛、腹痛、喉のつかえ感などは、ストレスが関係することもあれば、身体の病気が影響していることもあります。必要に応じて内科と連携しながら、心と体の両面から状態を確認できることが当院の特長です。</p>
+        </div>
+      </div>
+      <div class="reason-card fade-in">
+        <div class="reason-card-img" data-img-id="img-r3" onclick="openImgDialog(this)">🚉<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="reason-card-body">
+          <p class="reason-num">REASON 03</p>
+          <h3>日吉駅直結・夜21時まで・土日祝診療で通いやすい</h3>
+          <p>メンタルの不調は、無理なく通い続けられることが大切です。当院は日吉駅西口直結で、平日夜21時まで、土日祝も診療。仕事帰りや学校帰り、平日に時間を取りにくい方でも受診しやすく、継続通院につなげやすい体制です。</p>
+        </div>
+      </div>
+      <div class="reason-card fade-in">
+        <div class="reason-card-img" data-img-id="img-r4" onclick="openImgDialog(this)">📱<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="reason-card-body">
+          <p class="reason-num">REASON 04</p>
+          <h3>LINEを活用した通院サポート</h3>
+          <p>予約や問診だけでなく、次回受診のリマインドやご案内など、LINEを活用したサポートにも対応予定です。受診のハードルを下げ、治療を無理なく続けやすいよう、デジタルの利便性と人の手による安心の両立を目指します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 診療内容 -->
+<section id="treatment-content" class="section-dark">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">対応する主なご相談</h2>
+    </div>
+  </div>
+  <div class="carousel-wrap">
+    <button class="carousel-btn prev" onclick="scrollCarousel(this,-1)">‹</button>
+    <div class="carousel">
+      <div class="card">
+        <div class="card-img" style="background:rgba(91,175,224,0.15);" data-img-id="img-c1" onclick="openImgDialog(this)">💼<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">働く世代</span>
+          <h3>働く世代のメンタルヘルス</h3>
+          <p>仕事のストレス、職場での人間関係、異動や環境変化による不調、気分の落ち込み、出勤前のつらさなど、働く世代に多い悩みに対応します。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:rgba(91,175,224,0.15);" data-img-id="img-c2" onclick="openImgDialog(this)">🎓<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">学生</span>
+          <h3>学生のこころの不調・不安</h3>
+          <p>あがり症、不安、対人緊張、学校へ行こうとすると体調が悪くなる、朝起きられないなど、学生生活に影響する不調にも対応します。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:rgba(91,175,224,0.15);" data-img-id="img-c3" onclick="openImgDialog(this)">🌙<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">睡眠</span>
+          <h3>不眠・過眠など睡眠の悩み</h3>
+          <p>寝つけない、途中で目が覚める、朝起きられない、昼間に眠気が強いなど、睡眠の悩みは生活全体に影響します。生活リズムも含めて確認します。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img" style="background:rgba(91,175,224,0.15);" data-img-id="img-c4" onclick="openImgDialog(this)">💓<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+        <div class="card-body">
+          <span class="card-tag">身体症状</span>
+          <h3>動悸・腹痛など身体症状を伴う不調</h3>
+          <p>検査では異常がないのに、動悸、息苦しさ、喉のつかえ感、頭痛、腹痛、だるさが続く。必要に応じて内科と連携しながら対応します。</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-btn next" onclick="scrollCarousel(this,1)">›</button>
+  </div>
+  <div class="section-cta">
+    <a href="#" class="btn-blue">相談できる症状を見る</a>
+  </div>
+</section>
+
+<!-- 5. 治療方針 -->
+<section id="treatment">
+  <div class="section-inner fade-in">
+    <div class="section-header">
+      <h2 class="section-title">薬に頼りすぎない治療提案を<br>大切にしています</h2>
+    </div>
+    <p class="treatment-body">
+      心療内科というと、すぐに薬が出るのではと不安に感じる方も少なくありません。当院では、現在の状態や生活背景を丁寧に整理したうえで、必要な治療を一緒に考えていきます。お薬が必要な場合も、目的や使い方を説明しながらご提案します。
+    </p>
+    <div class="treatment-sub">
+      <h3>必要に応じて、薬以外の選択肢も相談可能</h3>
+      <p>状態やご希望に応じて、生活面の調整やカウンセリング、グループ院連携によるTMS治療など、薬以外の選択肢についてもご相談いただけます。できるだけ薬に頼りたくない方や、治療の選択肢を知りたい方もご相談ください。</p>
+    </div>
+    <div class="section-cta">
+      <a href="#reserve" class="btn-blue">治療について相談する</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 専門医・医師紹介 -->
+<section id="doctor" class="section-pale">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">心療内科の専門医が診る、<br>安心の診療体制</h2>
+      <p class="section-sub">
+        不眠、不安、気分の落ち込み、動悸、息苦しさ、喉のつかえ感、頭痛、腹痛など、こころとからだの両面にあらわれる不調を総合的に診ていきます。必要に応じて院内の内科とも連携し、身体面の確認も含めて幅広く対応します。
+      </p>
+    </div>
+    <div class="doctor-card fade-in">
+      <div class="doctor-card-img" data-img-id="img-doc" onclick="openImgDialog(this)">👨‍⚕️<div class="edit-overlay"><span>🖼</span>画像を設定</div></div>
+      <div class="doctor-card-body">
+        <p class="doctor-label">心療内科・精神科を担当する医師</p>
+        <p class="doctor-name">医師名（テンプレート）</p>
+        <div class="doctor-tags">
+          <span class="doctor-tag">心療内科専門医</span>
+          <span class="doctor-tag">資格・所属学会</span>
+          <span class="doctor-tag">対応曜日</span>
+        </div>
+        <p class="doctor-greeting">
+          心療内科・精神科領域の専門性をもとに、不眠、不安、気分の落ち込み、ストレスによる身体症状などを幅広く診療します。患者さんのお話を丁寧にうかがい、こころとからだの両面から、無理のない治療方針を一緒に考えていきます。
+        </p>
+      </div>
+    </div>
+    <div class="section-cta fade-in">
+      <a href="#" class="btn-blue">医師紹介を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 内科連携 -->
+<section>
+  <div class="section-inner fade-in">
+    <div class="section-header">
+      <h2 class="section-title">その症状、心療内科か<br>内科か迷う方へ</h2>
+    </div>
+    <p class="treatment-body">
+      気分の落ち込みや不安だけでなく、動悸、息苦しさ、頭痛、腹痛、喉の違和感など、こころの不調は身体症状として現れることがあります。当院では、こころの問題か、からだの問題かまだ分からない段階でもご相談いただける体制を整えています。
+    </p>
+    <div class="section-cta">
+      <a href="#reserve" class="btn-blue">何科に行くべきか相談する</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 初診の流れ -->
+<section id="flow" class="section-pale">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">はじめての方へ｜受診の流れ</h2>
+    </div>
+    <ul class="flow-list fade-in">
+      <li class="flow-item">
+        <div class="flow-num">1</div>
+        <div class="flow-content">
+          <h4>WEBまたはLINEで予約</h4>
+          <p>24時間いつでもオンラインでご予約いただけます。LINEからも簡単に予約できます。</p>
+        </div>
+      </li>
+      <li class="flow-item">
+        <div class="flow-num">2</div>
+        <div class="flow-content">
+          <h4>事前問診の入力</h4>
+          <p>来院前にスマートフォンから問診をご記入いただきます。当日の待ち時間短縮につながります。</p>
+        </div>
+      </li>
+      <li class="flow-item">
+        <div class="flow-num">3</div>
+        <div class="flow-content">
+          <h4>ご来院・受付</h4>
+          <p>日吉駅西口直結。3階の落ち着いた診療エリアへご案内します。</p>
+        </div>
+      </li>
+      <li class="flow-item">
+        <div class="flow-num">4</div>
+        <div class="flow-content">
+          <h4>診察</h4>
+          <p>症状や生活状況、経過をじっくりうかがいます。うまく言葉にできなくても問題ありません。</p>
+        </div>
+      </li>
+      <li class="flow-item">
+        <div class="flow-num">5</div>
+        <div class="flow-content">
+          <h4>治療方針のご提案</h4>
+          <p>今の状態を整理したうえで、薬の使用の有無も含め、一緒に治療方針を考えていきます。</p>
+        </div>
+      </li>
+      <li class="flow-item">
+        <div class="flow-num">6</div>
+        <div class="flow-content">
+          <h4>次回予約・通院サポート</h4>
+          <p>LINEを活用したリマインドなど、継続通院をサポートする体制を整えています。</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 9. アクセス・診療時間 -->
+<section id="access">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">日吉駅直結で、通いやすい<br>心療内科・精神科</h2>
+    </div>
+    <div class="access-grid fade-in">
+      <div class="access-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6491.545765396057!2d139.6446792944378!3d35.559310940507004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185f2ef657b5ed%3A0x22cf888cf8005967!2z5pel5ZCJ44GT44GT44KN44G_5b-D55mC5YaF56eR44O757K-56We56eR!5e0!3m2!1sja!2sjp!4v1781685587922!5m2!1sja!2sjp"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="こころみクリニック日吉駅前院 地図">
+        </iframe>
+      </div>
+      <div class="access-info">
+        <h3>こころみクリニック日吉駅前院</h3>
+        <address>
+          神奈川県横浜市港北区日吉2-1-4<br>
+          東急東横線・目黒線、横浜市営地下鉄グリーンライン<br>
+          日吉駅西口直結　東急アベニュー隣接
+        </address>
+        <table class="hours-table">
+          <thead>
+            <tr><th>診療時間</th><th>平日</th><th>土日祝</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>午前</td><td>〇</td><td>〇</td></tr>
+            <tr><td>午後〜21時</td><td>〇</td><td>〇</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:11px;color:var(--muted);margin-top:10px;">※予約優先制　※詳細な診療時間はお問い合わせください</p>
+      </div>
+    </div>
+    <div class="section-cta fade-in" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="#" class="btn-blue">アクセスを見る</a>
+      <a href="#reserve" class="btn-primary" style="background:var(--navy);">初診WEB予約</a>
+    </div>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip fade-in">
+  <div class="info-grid">
+    <div class="info-item">
+      <div class="label">アクセス</div>
+      <div class="value">日吉駅西口<br>直結</div>
+    </div>
+    <div class="info-item">
+      <div class="label">夜間診療</div>
+      <div class="value">平日夜<br>21時まで</div>
+    </div>
+    <div class="info-item">
+      <div class="label">休日診療</div>
+      <div class="value">土日祝も<br>診療</div>
+    </div>
+    <div class="info-item">
+      <div class="label">予約方法</div>
+      <div class="value">WEB・LINE<br>24時間受付</div>
+      <div class="note">予約優先制</div>
+    </div>
+  </div>
+</div>
+
+<!-- 10. FAQ -->
+<section id="faq" class="section-pale">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <h2 class="section-title">はじめての受診でも安心していただくためのQ&A</h2>
+    </div>
+    <ul class="faq-list fade-in">
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          心療内科と精神科、どちらを受診すればよいですか？
+        </button>
+        <div class="faq-a">眠れない、気分が落ちる、不安が強い、動悸や腹痛が続くなどの症状は、心療内科・精神科の相談対象になることがあります。どちらに行くべきか迷う段階でも、まずはご相談ください。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          初診ではどんな流れになりますか？
+        </button>
+        <div class="faq-a">WEBまたはLINEで予約し、必要に応じて事前問診を入力してご来院いただきます。診察では症状や生活状況、経過をうかがい、今の状態を整理したうえで治療方針をご提案します。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          初診では何を相談できますか？
+        </button>
+        <div class="faq-a">不眠、気分の落ち込み、不安、仕事や学校のストレス、動悸、息苦しさ、喉のつかえ感、頭痛、腹痛など、こころとからだの両方の不調をご相談いただけます。うまく言葉にできなくても問題ありません。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          薬を飲みたくないのですが、受診してもよいですか？
+        </button>
+        <div class="faq-a">はい。必ず薬を使う前提ではありません。状態やご希望をうかがいながら、必要に応じて内服薬、生活面の調整、その他の選択肢も含めて一緒に治療方針を考えていきます。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          薬の副作用が心配です。
+        </button>
+        <div class="faq-a">薬が必要な場合には、効果だけでなく副作用や注意点もできるだけわかりやすくご説明します。不安がある場合は遠慮なくご相談ください。無理なく続けられることを大切にしています。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          動悸や腹痛など身体の症状でも相談できますか？
+        </button>
+        <div class="faq-a">はい。こころの不調が、動悸、息苦しさ、頭痛、腹痛、喉のつかえ感などの身体症状として現れることがあります。必要に応じて内科と連携しながら確認していきます。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          内科とも連携してもらえますか？
+        </button>
+        <div class="faq-a">はい。必要に応じて院内の内科と連携しながら診療を行います。心療内科か内科で迷っている方も、まずはご相談いただけます。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          学生でも受診できますか？
+        </button>
+        <div class="faq-a">はい。あがり症、不安、対人緊張、学校へ行こうとすると体調が悪くなる、朝起きられないなど、学生生活に影響する不調についてもご相談いただけます。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          仕事が忙しくても通えますか？
+        </button>
+        <div class="faq-a">平日夜21時まで、土日も診療しているため、仕事帰りや学校帰り、平日に時間を取りにくい方でも受診しやすい体制です。日吉駅西口直結で通いやすさにも配慮しています。</div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-icon">+</span>
+          周囲に知られずに受診しやすいですか？
+        </button>
+        <div class="faq-a">心療内科・精神科は、人目が気になって受診を迷う方も少なくありません。当院では3階の奥まった落ち着いた診療環境でご案内し、初めての方でも比較的受診しやすい空間づくりを大切にしています。</div>
+      </li>
+    </ul>
+    <div class="section-cta fade-in">
+      <a href="#reserve" class="btn-blue">Q&Aを見て予約する</a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. 最終CTA -->
+<div id="reserve" class="cta-banner fade-in">
+  <h2>つらさを抱え込む前に、<br>まずはご相談ください</h2>
+  <p class="strong-copy">日吉駅直結。夜21時まで、土日祝も。<br>こころも、からだも、まとめて相談。</p>
+  <p>まだ受診するほどではないかもしれない、何を話せばよいかわからない。<br>そう感じている方ほど、早めの相談が助けになることがあります。<br>眠れない、気分が落ちる、不安が強い、動悸や腹痛が続く。<br>そんな不調を、こころとからだ両面から一緒に整理します。</p>
+  <div class="cta-btn-group">
+    <a href="#" class="btn-white">初診WEB予約</a>
+    <a href="#" class="btn-white-line">LINEで予約する</a>
+    <a href="#access" class="btn-sub">アクセスを見る</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <iframe
+    class="footer-map"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6491.545765396057!2d139.6446792944378!3d35.559310940507004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185f2ef657b5ed%3A0x22cf888cf8005967!2z5pel5ZCJ44GT44GT44KN44G_5b-D55mC5YaF56eR44O757K-56We56eR!5e0!3m2!1sja!2sjp!4v1781685587922!5m2!1sja!2sjp"
+    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    title="こころみクリニック日吉駅前院 地図">
+  </iframe>
+  <div class="footer-body">
+    <div class="footer-col">
+      <div class="footer-logo">こころみクリニック<br>日吉駅前院</div>
+      <p>心療内科・精神科</p>
+    </div>
+    <div class="footer-col">
+      <h4>所在地・アクセス</h4>
+      <address>
+        神奈川県横浜市港北区日吉2-1-4<br>
+        日吉駅西口直結<br>
+        東急アベニュー隣接
+      </address>
+    </div>
+    <div class="footer-col">
+      <h4>診療情報</h4>
+      <p>
+        心療内科・精神科<br>
+        平日夜21時まで<br>
+        土日祝も診療<br>
+        予約優先制
+      </p>
+    </div>
+    <div class="footer-col">
+      <h4>ご予約</h4>
+      <p>
+        WEB予約：24時間受付<br>
+        LINE予約：24時間受付<br><br>
+        まずはお気軽にご相談ください
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© こころみクリニック日吉駅前院. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 画像URL入力ダイアログ -->
+<div class="img-dialog-backdrop" id="imgDialogBackdrop">
+  <div class="img-dialog">
+    <h4>🖼 画像URLを入力してください</h4>
+    <input type="text" id="imgUrlInput" placeholder="https://lh7-rt.googleusercontent.com/..." oninput="previewImg()">
+    <img id="imgDialogPreview" class="img-dialog-preview" alt="プレビュー">
+    <p class="img-dialog-note">GoogleサイトにアップロードしてURLをコピーしてください</p>
+    <div class="img-dialog-btns">
+      <button class="btn-cancel" onclick="closeImgDialog()">キャンセル</button>
+      <button class="btn-apply" onclick="applyImg()">適用</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══ 画像管理パネル ═══ -->
+<div id="imgPanel" style="display:none; position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,0.5); overflow-y:auto;">
+  <div style="background:#fff; max-width:640px; margin:40px auto; border-radius:14px; overflow:hidden; font-family:'Noto Sans JP',sans-serif;">
+    <div style="background:#2A5F96; padding:18px 24px; display:flex; align-items:center; justify-content:space-between;">
+      <div style="color:#fff; font-size:16px; font-weight:700;">🖼 画像管理パネル</div>
+      <button onclick="document.getElementById('imgPanel').style.display='none'" style="background:rgba(255,255,255,0.2); color:#fff; border:none; border-radius:6px; padding:6px 14px; font-size:13px; cursor:pointer;">閉じる</button>
+    </div>
+    <div style="padding:20px 24px 8px; font-size:12px; color:#6A96BB; line-height:1.7; border-bottom:1px solid #e8f0f8;">
+      GoogleサイトにWEBP画像をアップロードし、右クリック→「画像のURLをコピー」して貼り付けてください。<br>
+      「一括適用」を押すと入力済みのURLがすべて反映されます。
+    </div>
+    <div style="padding:16px 24px;" id="imgPanelRows"></div>
+    <div style="padding:12px 24px 24px; display:flex; gap:10px; justify-content:flex-end; border-top:1px solid #e8f0f8;">
+      <button onclick="clearAllImgs()" style="padding:10px 22px; border-radius:7px; font-size:13px; font-weight:700; cursor:pointer; border:none; background:#fef0f0; color:#c0392b;">全クリア</button>
+      <button onclick="applyAllImgs()" style="padding:10px 28px; border-radius:7px; font-size:13px; font-weight:700; cursor:pointer; border:none; background:#4A90CC; color:#fff;">一括適用</button>
+    </div>
+  </div>
+</div>
+
+<!-- パネル開閉ボタン（画面右下に固定） -->
+<button id="imgPanelToggle" onclick="openImgPanel()" title="画像管理パネルを開く" style="
+  position:fixed; right:18px; bottom:24px; z-index:9998;
+  background:#2A5F96; color:#fff; border:none; border-radius:50px;
+  padding:12px 20px; font-size:13px; font-weight:700;
+  box-shadow:0 4px 18px rgba(0,0,0,0.25); cursor:pointer;
+  font-family:'Noto Sans JP',sans-serif; display:flex; align-items:center; gap:8px;
+">🖼 画像管理</button>
+
+<script>
+// カルーセル
+function scrollCarousel(btn, dir) {
+  const carousel = btn.closest('.carousel-wrap').querySelector('.carousel');
+  carousel.scrollBy({ left: dir * 300, behavior: 'smooth' });
+}
+
+// FAQ
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  item.classList.toggle('open');
+}
+
+// フェードイン
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// 画像ダイアログ
+let _target = null;
+function openImgDialog(el) {
+  _target = el;
+  const existing = el.querySelector('img');
+  document.getElementById('imgUrlInput').value = existing ? existing.src : '';
+  const preview = document.getElementById('imgDialogPreview');
+  if (existing) { preview.src = existing.src; preview.style.display = 'block'; }
+  else { preview.style.display = 'none'; }
+  document.getElementById('imgDialogBackdrop').classList.add('open');
+}
+function closeImgDialog() {
+  document.getElementById('imgDialogBackdrop').classList.remove('open');
+  _target = null;
+}
+function previewImg() {
+  const url = document.getElementById('imgUrlInput').value.trim();
+  const preview = document.getElementById('imgDialogPreview');
+  if (url) { preview.src = url; preview.style.display = 'block'; }
+  else { preview.style.display = 'none'; }
+}
+function applyImg() {
+  if (!_target) return;
+  const url = document.getElementById('imgUrlInput').value.trim();
+  if (!url) { closeImgDialog(); return; }
+  const slotId = _target.dataset.imgId || null;
+  setImg(slotId || '__direct__', url);
+  // slotIdなし（直接ターゲット指定）の場合は直接処理
+  if (!slotId) {
+    const oldImg = _target.querySelector('img');
+    if (oldImg) oldImg.remove();
+    _target.childNodes.forEach(n => { if (n.nodeType === 3) n.textContent = ''; });
+    const img = new Image();
+    img.alt = '';
+    img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;';
+    img.src = url;
+    _target.insertBefore(img, _target.firstChild);
+  }
+  closeImgDialog();
+}
+document.getElementById('imgDialogBackdrop').addEventListener('click', function(e) {
+  if (e.target === this) closeImgDialog();
+});
+
+// ── 画像管理パネル ──
+const IMG_SLOTS = [
+  {id:'img-s1', label:'症状①｜睡眠'},
+  {id:'img-s2', label:'症状②｜気分'},
+  {id:'img-s3', label:'症状③｜不安・緊張'},
+  {id:'img-s4', label:'症状④｜身体症状'},
+  {id:'img-s5', label:'症状⑤｜原因不明の不調'},
+  {id:'img-r1', label:'理由①｜落ち着いた環境'},
+  {id:'img-r2', label:'理由②｜心身まとめて相談'},
+  {id:'img-r3', label:'理由③｜駅直結・夜21時'},
+  {id:'img-r4', label:'理由④｜LINEサポート'},
+  {id:'img-c1', label:'診療①｜働く世代'},
+  {id:'img-c2', label:'診療②｜学生'},
+  {id:'img-c3', label:'診療③｜睡眠'},
+  {id:'img-c4', label:'診療④｜身体症状'},
+  {id:'img-hero', label:'ヒーロー背景'},
+  {id:'img-doc', label:'医師写真'},
+];
+
+function openImgPanel() {
+  const panel = document.getElementById('imgPanel');
+  const rows = document.getElementById('imgPanelRows');
+  rows.innerHTML = '';
+  IMG_SLOTS.forEach(slot => {
+    const el = document.querySelector('[data-img-id="'+slot.id+'"]');
+    const existingImg = el ? el.querySelector('img') : null;
+    const currentUrl = existingImg ? existingImg.src : '';
+    const row = document.createElement('div');
+    row.style.cssText = 'display:grid; grid-template-columns:1fr 2fr 36px; gap:8px; align-items:center; padding:8px 0; border-bottom:1px solid #f0f5fa;';
+    row.innerHTML = `
+      <label style="font-size:12px; color:#2A4060; font-weight:500; line-height:1.4;">${slot.label}</label>
+      <input type="text" data-slot="${slot.id}" value="${currentUrl}"
+        placeholder="https://lh7-rt.googleusercontent.com/..."
+        style="width:100%; border:1px solid #c8ddf0; border-radius:5px; padding:7px 9px; font-size:11px; color:#2A4060; outline:none;">
+      <div style="width:32px; height:32px; border-radius:4px; overflow:hidden; background:#f0f5fa; flex-shrink:0;">
+        ${currentUrl ? `<img src="${currentUrl}" style="width:100%;height:100%;object-fit:cover;">` : ''}
+      </div>`;
+    rows.appendChild(row);
+  });
+  panel.style.display = 'block';
+}
+
+function setImg(slotId, url) {
+  if (!url) return;
+  if (slotId === 'img-hero') {
+    const hero = document.querySelector('.hero');
+    const cur = getComputedStyle(hero).backgroundImage;
+    const parts = cur.split(', url(');
+    if (parts.length >= 2) {
+      parts[parts.length - 1] = "url('" + url + "')";
+      hero.style.backgroundImage = parts.join(', url(');
+    } else {
+      hero.style.backgroundImage = "url('" + url + "')";
+    }
+    return;
+  }
+  const el = document.querySelector('[data-img-id="' + slotId + '"]');
+  if (!el) return;
+  const oldImg = el.querySelector('img');
+  if (oldImg) oldImg.remove();
+  el.childNodes.forEach(n => { if (n.nodeType === 3) n.textContent = ''; });
+  const img = new Image();
+  img.alt = '';
+  img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;';
+  img.src = url;
+  el.insertBefore(img, el.firstChild);
+}
+
+function applyAllImgs() {
+  let count = 0;
+  document.querySelectorAll('#imgPanelRows input[data-slot]').forEach(input => {
+    const url = input.value.trim();
+    if (!url) return;
+    setImg(input.dataset.slot, url);
+    count++;
+  });
+  document.getElementById('imgPanel').style.display = 'none';
+  if (count > 0) alert('\u2705 ' + count + '\u679a\u306e\u753b\u50cf\u3092\u9069\u7528\u3057\u307e\u3057\u305f');
+}
+
+function clearAllImgs() {
+  if (!confirm('設定済みの画像URLをすべてクリアしますか？')) return;
+  document.querySelectorAll('#imgPanelRows input[data-slot]').forEach(i => i.value = '');
+}
+
+// 既存の openImgDialog もパネルから呼べるよう維持
+
+</script>
+</body>
+</html>
